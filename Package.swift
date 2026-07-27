@@ -9,13 +9,13 @@ enum Framework: String, CaseIterable {
     case tradecorePrebid = "TradecorePrebid"
 }
 
-let VERSION = "1.3.19"
+let VERSION = "1.3.20"
 let CHECKSUMS: [String: String] = [
-    "Tradecore": "a38a40b88128ef5bad5f298ae1c68dbc7f0520a17be25df7bde3353cb08479ba",
-    "TradecoreAmazon": "8c62a24d58c52c2780072618ea5d1564034f0052352f4d68c0327170b57f5356",
-    "TradecoreGoogleInteractiveMediaAds": "95dc4cb22c7f26c62a3f6670ea891cfa29e8f3baa6903fd49220f14a71fa0767",
-    "TradecoreGoogleMobileAds": "cddcead3c409878f189e1313e5269866d5e9340d4a74765a77b299ef1d8da1dd",
-    "TradecorePrebid": "e0f3741023a1ddd4c8cbe6ac9954c35036e487222e4366dc9f686a218f0f2144"
+    "Tradecore": "e3c911415c87032e8d2b8dfe3eeededad91bed106b095995be0092227f292b80",
+    "TradecoreAmazon": "d26c7a17b3fd8b3334bcd02ec6e9c24f34c502b619b5cf778dec8b8cc9d601d9",
+    "TradecoreGoogleInteractiveMediaAds": "ea5bd17829b88e307ff9ee4952e038248b8cac681eae807d27c249b23bd5ca71",
+    "TradecoreGoogleMobileAds": "4000d850fc47865baa0f52e58f3b08bc25b300ba40f1d1952e5e4f6aae54e6e2",
+    "TradecorePrebid": "32902281845b5dc0c142c7a9c2a728bbf81079f82a92b9db274b0ecdb6b2b2e9"
 ]
 
 func wrapperName(_ framework: Framework) -> String {
